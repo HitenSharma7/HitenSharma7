@@ -1,9 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0B1020,40:0E7490,75:3B82F6,100:7C3AED&text=Hiten%20Sharma&fontColor=FFFFFF&fontSize=62&fontAlignY=36&animation=fadeIn&desc=Software%20Engineer%20%C2%B7%20Full%20Stack%20%26%20Mobile%20Developer&descSize=20&descAlignY=58&descColor=A5F3FC" alt="Hiten Sharma - Software Engineer, Full Stack and Mobile Developer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:0B1020,40:0E7490,75:3B82F6,100:7C3AED&section=header" alt="" width="100%" />
+
+<h1>Hiten Sharma</h1>
+
+<b>Software Engineer · Full Stack and Mobile Developer</b>
+
+<br /><br />
 
 <a href="https://github.com/HitenSharma7">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=760&height=48&lines=Building+mobile+apps+people+actually+use;Full+stack+with+React+Native+%26+Node.js;Learning+software+architecture+one+project+at+a+time;B.Tech+CSE+%E2%80%A2+India" alt="Typing animation introducing Hiten Sharma" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=760&height=48&lines=Building+mobile+apps+people+actually+use;Full+stack+with+React+Native+and+Node.js;Learning+software+architecture+one+project+at+a+time;B.Tech+CSE+%E2%80%A2+India" alt="Typing animation introducing Hiten Sharma" />
 </a>
 
 <br />
@@ -26,11 +32,7 @@
 
 <br />
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&height=64&color=0:0B1020,50:0E7490,100:7C3AED&text=About%20Me&fontColor=FFFFFF&fontSize=26&fontAlignY=52&section=header" alt="About Me" width="100%" />
-</div>
-
-<br />
+<h2 align="center">👋 About Me</h2>
 
 I'm **Hiten**, a Computer Science & Engineering undergraduate (B.Tech) from India who loves turning ideas into products people can hold in their hands, mostly on a phone screen.
 
@@ -47,14 +49,10 @@ I work across the stack: React Native on the front, Node.js and PostgreSQL behin
 
 <br />
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&height=64&color=0:0B1020,50:0E7490,100:7C3AED&text=Developer%20Philosophy&fontColor=FFFFFF&fontSize=26&fontAlignY=52&section=header" alt="Developer Philosophy" width="100%" />
-</div>
-
-<br />
+<h2 align="center">🧭 Developer Philosophy</h2>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1200&color=A5F3FC&center=true&vCenter=true&width=620&height=36&lines=Build+it.+Ship+it.+Learn+from+it." alt="Build it. Ship it. Learn from it." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1200&color=22D3EE&center=true&vCenter=true&width=620&height=36&lines=Build+it.+Ship+it.+Learn+from+it." alt="Build it. Ship it. Learn from it." />
 </div>
 
 <br />
@@ -84,11 +82,7 @@ I work across the stack: React Native on the front, Node.js and PostgreSQL behin
 
 <br />
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&height=64&color=0:0B1020,50:0E7490,100:7C3AED&text=Tech%20Stack%20%26%20Tools&fontColor=FFFFFF&fontSize=26&fontAlignY=52&section=header" alt="Tech Stack and Tools" width="100%" />
-</div>
-
-<br />
+<h2 align="center">🛠️ Tech Stack and Tools</h2>
 
 <table align="center">
   <tr>
@@ -100,8 +94,9 @@ I work across the stack: React Native on the front, Node.js and PostgreSQL behin
   <tr>
     <td align="center"><img src="https://img.shields.io/badge/Frontend_%26_Mobile-3B82F6?style=for-the-badge" alt="Frontend and Mobile" /></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=react,expo,redux,tailwind&theme=dark" alt="React, Expo, Redux, Tailwind CSS" /><br />
+      <img src="https://skillicons.dev/icons?i=react,redux,tailwind&theme=dark" alt="React, Redux, Tailwind CSS" /><br />
       <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+      <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
       <img src="https://img.shields.io/badge/Expo_Router-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo Router" />
       <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" alt="Redux Toolkit" />
       <img src="https://img.shields.io/badge/NativeWind-38BDF8?style=flat-square" alt="NativeWind" />
@@ -141,11 +136,7 @@ I work across the stack: React Native on the front, Node.js and PostgreSQL behin
 
 <br />
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&height=64&color=0:0B1020,50:0E7490,100:7C3AED&text=Technical%20Expertise&fontColor=FFFFFF&fontSize=26&fontAlignY=52&section=header" alt="Technical Expertise" width="100%" />
-</div>
-
-<br />
+<h2 align="center">🎯 Technical Expertise</h2>
 
 <table align="center">
   <tr>
@@ -164,7 +155,7 @@ I work across the stack: React Native on the front, Node.js and PostgreSQL behin
       REST APIs in Node.js and Express, request validation with Zod, relational data with PostgreSQL and Prisma, deployed on Render with Neon-hosted databases.
     </td>
     <td width="50%" valign="top">
-      <h4>🏗️ Architecture & Product</h4>
+      <h4>🏗️ Architecture and Product</h4>
       Thinking about how features, data and services fit together, and learning to make those decisions as a team.
     </td>
   </tr>
@@ -172,11 +163,7 @@ I work across the stack: React Native on the front, Node.js and PostgreSQL behin
 
 <br />
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&height=64&color=0:0B1020,50:0E7490,100:7C3AED&text=Featured%20Project%3A%20CineLogue&fontColor=FFFFFF&fontSize=26&fontAlignY=52&section=header" alt="Featured Project: CineLogue" width="100%" />
-</div>
-
-<br />
+<h2 align="center">🎬 Featured Project: CineLogue</h2>
 
 <div align="center">
   <img src="https://img.shields.io/badge/%F0%9F%8E%9E%EF%B8%8F_NOW_PLAYING-Flagship_Collaborative_Project-7C3AED?style=for-the-badge" alt="Now playing: flagship collaborative project" />
@@ -199,7 +186,7 @@ I work across the stack: React Native on the front, Node.js and PostgreSQL behin
     </td>
     <td align="center" width="33%" valign="top">
       <h3>⭐</h3>
-      <b>Ratings & Reviews</b><br />
+      <b>Ratings and Reviews</b><br />
       <sub>Share what you think</sub>
     </td>
     <td align="center" width="33%" valign="top">
@@ -216,19 +203,20 @@ I work across the stack: React Native on the front, Node.js and PostgreSQL behin
     </td>
     <td align="center" valign="top">
       <h3>🧬</h3>
-      <b>Taste DNA & Taste Match</b><br />
+      <b>Taste DNA and Taste Match</b><br />
       <sub>Explore your taste, compare with friends</sub>
     </td>
     <td align="center" valign="top">
       <h3>👥</h3>
-      <b>Social & Notifications</b><br />
+      <b>Social and Notifications</b><br />
       <sub>Profiles, friendships, updates</sub>
     </td>
   </tr>
 </table>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=react,expo,ts,nodejs,express,postgres,prisma&theme=dark" alt="React Native, Expo, TypeScript, Node.js, Express, PostgreSQL, Prisma" /><br />
+  <img src="https://skillicons.dev/icons?i=react,ts,nodejs,express,postgres,prisma&theme=dark" alt="React Native, TypeScript, Node.js, Express, PostgreSQL, Prisma" /><br />
+  <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
   <img src="https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white" alt="Clerk" />
   <img src="https://img.shields.io/badge/Trakt_API-ED1C24?style=flat-square" alt="Trakt API" />
   <img src="https://img.shields.io/badge/Express-5-000000?style=flat-square&logo=express&logoColor=white" alt="Express 5" />
@@ -238,11 +226,7 @@ I work across the stack: React Native on the front, Node.js and PostgreSQL behin
 
 <br />
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&height=64&color=0:0B1020,50:0E7490,100:7C3AED&text=Project%20Showcase&fontColor=FFFFFF&fontSize=26&fontAlignY=52&section=header" alt="Project Showcase" width="100%" />
-</div>
-
-<br />
+<h2 align="center">🗂️ Project Showcase</h2>
 
 <div align="center">
   <sub>More projects will land here as I finish and publish them.</sub>
@@ -279,11 +263,7 @@ I work across the stack: React Native on the front, Node.js and PostgreSQL behin
 
 <br />
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&height=64&color=0:0B1020,50:0E7490,100:7C3AED&text=GitHub%20Statistics&fontColor=FFFFFF&fontSize=26&fontAlignY=52&section=header" alt="GitHub Statistics" width="100%" />
-</div>
-
-<br />
+<h2 align="center">📊 GitHub Statistics</h2>
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=HitenSharma7&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&icon_color=7C3AED&text_color=C9D1D9&count_private=false" alt="HitenSharma7 GitHub stats" width="49%" />
@@ -294,11 +274,7 @@ I work across the stack: React Native on the front, Node.js and PostgreSQL behin
 
 <br />
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&height=64&color=0:0B1020,50:0E7490,100:7C3AED&text=Contribution%20Graph&fontColor=FFFFFF&fontSize=26&fontAlignY=52&section=header" alt="Contribution Graph" width="100%" />
-</div>
-
-<br />
+<h2 align="center">📈 Contribution Graph</h2>
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=HitenSharma7&theme=tokyo-night&hide_border=true&area=true&bg_color=0B1020&color=22D3EE&line=7C3AED&point=FFFFFF" alt="HitenSharma7 contribution graph" width="100%" />
@@ -312,11 +288,7 @@ I work across the stack: React Native on the front, Node.js and PostgreSQL behin
 
 <br />
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&height=64&color=0:0B1020,50:0E7490,100:7C3AED&text=GitHub%20Trophies&fontColor=FFFFFF&fontSize=26&fontAlignY=52&section=header" alt="GitHub Trophies" width="100%" />
-</div>
-
-<br />
+<h2 align="center">🏆 GitHub Trophies</h2>
 
 <div align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=HitenSharma7&theme=nord&no-frame=true&no-bg=true&margin-w=12&column=7" alt="HitenSharma7 GitHub trophies" width="100%" />
@@ -324,11 +296,7 @@ I work across the stack: React Native on the front, Node.js and PostgreSQL behin
 
 <br />
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&height=64&color=0:0B1020,50:0E7490,100:7C3AED&text=Now%20%26%20Next&fontColor=FFFFFF&fontSize=26&fontAlignY=52&section=header" alt="Currently working on and learning" width="100%" />
-</div>
-
-<br />
+<h2 align="center">🔭 Now and Next</h2>
 
 <table align="center">
   <tr>
@@ -350,11 +318,7 @@ I work across the stack: React Native on the front, Node.js and PostgreSQL behin
 
 <br />
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&height=64&color=0:0B1020,50:0E7490,100:7C3AED&text=Beyond%20Coding&fontColor=FFFFFF&fontSize=26&fontAlignY=52&section=header" alt="Beyond Coding: Cinema, Gaming and Game Development" width="100%" />
-</div>
-
-<br />
+<h2 align="center">🎮 Beyond Coding</h2>
 
 <table align="center">
   <tr>
@@ -378,11 +342,7 @@ I work across the stack: React Native on the front, Node.js and PostgreSQL behin
 
 <br />
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&height=64&color=0:0B1020,50:0E7490,100:7C3AED&text=Let%27s%20Connect&fontColor=FFFFFF&fontSize=26&fontAlignY=52&section=header" alt="Let's Connect" width="100%" />
-</div>
-
-<br />
+<h2 align="center">🤝 Let's Connect</h2>
 
 <div align="center">
   I'm always happy to talk about mobile development, full stack engineering, or movies worth watching.<br />
@@ -396,5 +356,5 @@ I work across the stack: React Native on the front, Node.js and PostgreSQL behin
 <br />
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0:7C3AED,45:3B82F6,75:0E7490,100:0B1020&text=Thanks%20for%20stopping%20by&fontColor=FFFFFF&fontSize=26&fontAlignY=68&animation=twinkling" alt="Footer banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:7C3AED,45:3B82F6,75:0E7490,100:0B1020&section=footer" alt="" width="100%" />
 </div>

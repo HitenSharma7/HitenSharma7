@@ -182,7 +182,7 @@ I work across the stack: React Native on the front, Node.js and PostgreSQL behin
   <img src="https://img.shields.io/badge/%F0%9F%8E%9E%EF%B8%8F_NOW_PLAYING-Flagship_Collaborative_Project-7C3AED?style=for-the-badge" alt="Now playing: flagship collaborative project" />
   <br /><br />
   <a href="https://github.com/HitenSharma7/CineLogue">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=HitenSharma7&repo=CineLogue&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&icon_color=7C3AED&text_color=C9D1D9" alt="CineLogue repository card" width="70%" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=HitenSharma7&repo=CineLogue&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&icon_color=7C3AED&text_color=C9D1D9&v=2" alt="CineLogue repository card" width="70%" />
   </a>
 </div>
 

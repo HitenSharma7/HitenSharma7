@@ -277,21 +277,11 @@ I work across the stack: React Native on the front, Node.js and PostgreSQL behin
 <h2 align="center">📈 Contribution Graph</h2>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HitenSharma7&theme=tokyo-night&hide_border=true&area=true&bg_color=0B1020&color=22D3EE&line=7C3AED&point=FFFFFF" alt="HitenSharma7 contribution graph" width="100%" />
-  <br /><br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HitenSharma7/HitenSharma7/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HitenSharma7/HitenSharma7/output/github-snake.svg" />
     <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/HitenSharma7/HitenSharma7/output/github-snake-dark.svg" width="100%" />
   </picture>
-</div>
-
-<br />
-
-<h2 align="center">🏆 GitHub Trophies</h2>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=HitenSharma7&theme=nord&no-frame=true&no-bg=true&margin-w=12&column=7" alt="HitenSharma7 GitHub trophies" width="100%" />
 </div>
 
 <br />

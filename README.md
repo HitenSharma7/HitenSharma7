@@ -1,16 +1,36 @@
-# 👋 Hey, I'm Hiten Sharma!
+ <div align="center">
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=HITEN%20SHARMA&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20%26%20Mobile%20Developer&descAlignY=58&descSize=17" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Software+Engineer+in+the+Making;Full+Stack+%26+Mobile+Developer;React+Native+%7C+Node.js+%7C+TypeScript;Building+Things+That+People+Love+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Hiten+Sharma+%F0%9F%91%8B;Full+Stack+%26+Mobile+Developer;React+Native+%7C+Node.js+%7C+TypeScript;Turning+Ideas+Into+Real+Products;Building+Something+Meaningful+%F0%9F%9A%80" />
 
-### Building experiences, one line of code at a time. 🚀
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-HitenSharma7-181717?style=for-the-badge&logo=github)](https://github.com/HitenSharma7)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/hiten-sharma-531796319)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hitens384@gmail.com)
+### Building digital experiences. Solving real problems. Creating things that matter.
 
-<img src="https://komarev.com/ghpvc/?username=HitenSharma7&style=for-the-badge&color=blueviolet" alt="Profile views" />
+<br/>
+
+<a href="https://github.com/HitenSharma7">
+<img src="https://komarev.com/ghpvc/?username=HitenSharma7&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" />
+</a>
+<a href="https://github.com/HitenSharma7?tab=followers">
+<img src="https://img.shields.io/github/followers/HitenSharma7?label=FOLLOWERS&style=for-the-badge&color=blue" />
+</a>
+<a href="https://github.com/HitenSharma7?tab=repositories">
+<img src="https://img.shields.io/badge/Repositories-Explore-181717?style=for-the-badge&logo=github" />
+</a>
+
+<br/><br/>
+
+<a href="https://linkedin.com/in/hiten-sharma-531796319">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:hitens384@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/HitenSharma7">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+</a>
 
 </div>
 
@@ -18,36 +38,88 @@
 
 ## 🧑‍💻 About Me
 
-I'm a Computer Science undergraduate and developer from India who enjoys building applications that solve real problems and create meaningful experiences.
+```yaml
+name: Hiten Sharma
+location: India 🇮🇳
+education: B.Tech in Computer Science & Engineering
+role: Software Engineer in the Making
 
-- 🎓 Pursuing B.Tech in Computer Science & Engineering.
-- 📱 Interested in Full Stack and Mobile Application Development.
-- ⚡ Working with React Native, Expo, Node.js and TypeScript.
-- 🎬 Building **CineLogue**, a social movie discovery and review platform.
-- 🧠 Exploring software architecture, APIs and scalable applications.
-- 🎯 Always learning, experimenting and improving.
+interests:
+  - Full Stack Development
+  - Mobile Application Development
+  - Backend Engineering
+  - Software Architecture
+  - Product Development
 
-> I don't just want to write code. I want to build products people actually enjoy using.
+currently_building: CineLogue
+currently_learning:
+  - Data Structures & Algorithms
+  - Advanced Backend Development
+  - Scalable Application Architecture
+
+mindset: Learn. Build. Break. Improve. Repeat.
+```
+
+I'm a Computer Science undergraduate passionate about turning ideas into functional, meaningful software.
+
+I enjoy working across the development lifecycle — from designing interfaces and building mobile applications to developing APIs and integrating backend services.
+
+I believe good software is more than just working code. It should be intuitive, reliable, maintainable and enjoyable to use.
+
+- 📱 Building cross-platform mobile experiences.
+- ⚙️ Developing backend services and REST APIs.
+- 🎬 Building **CineLogue**, a social platform for cinema enthusiasts.
+- 🧩 Interested in clean architecture and real-world engineering challenges.
+- 🚀 Always experimenting with new technologies and ideas.
+
+> **I don't just want to write code. I want to build products people remember.**
 
 ---
 
-## ⚒️ Tech Stack
+## 🛠️ Technologies & Tools
 
 <div align="center">
 
-### Languages
-<img src="https://skillicons.dev/icons?i=ts,js,python,html,css" />
+### 💻 Programming Languages
 
-### Frontend & Mobile
-<img src="https://skillicons.dev/icons?i=react,redux,tailwind,androidstudio,expo" />
+<img src="https://skillicons.dev/icons?i=ts,js,python,html,css&theme=dark" />
 
-### Backend & Database
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,firebase" />
+<br/><br/>
 
-### Tools & Platforms
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,linux" />
+### 📱 Frontend & Mobile Development
+
+<img src="https://skillicons.dev/icons?i=react,redux,tailwind,androidstudio&theme=dark" />
+
+<br/><br/>
+
+### ⚙️ Backend & Database
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,firebase&theme=dark" />
+
+<br/><br/>
+
+### 🔧 Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,linux&theme=dark" />
 
 </div>
+
+---
+
+## 💡 What I Work With
+
+| Area | Technologies |
+|:---|:---|
+| Mobile Development | React Native, Expo |
+| Frontend Development | React.js, TypeScript, NativeWind |
+| Backend Development | Node.js, Express.js |
+| API Development | REST APIs, Zod |
+| Authentication | Clerk |
+| Database | PostgreSQL |
+| ORM | Prisma |
+| External Integrations | Trakt API |
+| Version Control | Git, GitHub |
+| Deployment | Render, Neon, Expo EAS |
 
 ---
 
@@ -55,85 +127,129 @@ I'm a Computer Science undergraduate and developer from India who enjoys buildin
 
 <div align="center">
 
-### 🎬 CineLogue
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:141E30,100:243B55&height=100&section=header&text=CINELOGUE&fontSize=38&fontColor=ffffff&animation=fadeIn" width="100%" />
 
-**Discover. Review. Connect.**
+### 🎬 Discover. Review. Connect.
 
-A collaborative cross-platform social movie discovery and review platform built for cinema enthusiasts.
-
-Explore movies and TV shows, share reviews, manage your watchlist, track viewing history and connect with people who share your taste.
-
-[![Repository](https://img.shields.io/badge/Explore_CineLogue-181717?style=for-the-badge&logo=github)](https://github.com/HitenSharma7/CineLogue)
+**Cinema is better when it's shared.**
 
 </div>
 
-**Built with:** React Native · Expo · TypeScript · Node.js · Express · PostgreSQL · Prisma · Clerk · Trakt API
+**CineLogue** is a collaborative cross-platform social movie discovery and review platform built for people who love cinema.
 
-**Highlights:**
-- Movie and TV discovery.
-- Ratings, reviews and watchlists.
-- Watch history and user profiles.
-- Taste DNA and Taste Match.
-- Friendship and social features.
+It brings together movie discovery, personal entertainment tracking, taste-based insights and social interactions in one experience.
 
----
+### ✨ Key Features
 
-## 📊 GitHub Analytics
+- 🎥 **Movie & TV Discovery** — Explore trending, anticipated and popular titles.
+- ⭐ **Ratings & Reviews** — Share opinions and explore community reviews.
+- 📚 **Watchlist & History** — Organize titles and track viewing activity.
+- 🧬 **Taste DNA** — Visualize personal entertainment preferences.
+- 🤝 **Taste Match** — Compare entertainment preferences with friends.
+- 👥 **Social Connections** — Build friendships and explore user profiles.
+- 🔔 **Notifications** — Stay informed about social activity.
 
-<div align="center">
+### 🧰 Built With
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=HitenSharma7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HitenSharma7&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,ts,postgres,prisma&theme=dark" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=HitenSharma7&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/HitenSharma7/CineLogue">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-Explore_CineLogue-36BCF7?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
 
 ---
 
-## 📈 Contribution Graph
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=HitenSharma7&theme=tokyo-night&hide_border=true" width="100%" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=HitenSharma7&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HitenSharma7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+<br/><br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=HitenSharma7&theme=tokyonight&hide_border=true&background=0D1117" />
 
 </div>
 
 ---
 
-## 🏆 GitHub Achievements
+## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=HitenSharma7&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=HitenSharma7&bg_color=0d1117&color=36bcf7&line=36bcf7&point=ffffff&area=true&hide_border=true&custom_title=My%20Contribution%20Journey" width="100%" />
 
 </div>
 
 ---
 
-## 🎯 Current Focus
-
-- Building and improving CineLogue.
-- Strengthening Data Structures & Algorithms.
-- Improving backend architecture and API development.
-- Exploring scalable mobile application development.
-- Building projects that go beyond tutorials.
-
----
-
-## 🤝 Let's Connect!
-
-I'm always open to discussing technology, collaborating on interesting projects and connecting with fellow developers.
+## 🏆 GitHub Trophies
 
 <div align="center">
 
-### "Great software isn't just built. It's crafted."
+<img src="https://github-profile-trophy.vercel.app/?username=HitenSharma7&theme=algolia&no-frame=true&no-bg=true&margin-w=10&column=4" width="100%" />
 
-**Thanks for visiting my profile!** ❤️
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=36BCF7&height=120&section=footer" width="100%" />
+---
+
+## 🎯 Currently Focused On
+
+<div align="center">
+
+| 🚀 Focus | 🎯 Goal |
+|:---|:---|
+| CineLogue | Improving and developing the product |
+| Backend Engineering | Writing maintainable and scalable APIs |
+| DSA | Strengthening problem-solving skills |
+| Mobile Development | Building better React Native applications |
+| Software Engineering | Improving architecture and development practices |
+
+</div>
+
+---
+
+## 🧠 Beyond The Code
+
+- 🎬 A serious cinema enthusiast.
+- 🎮 Interested in gaming and game development.
+- 💡 Enjoys brainstorming product ideas.
+- 🛠️ Loves experimenting with new tools and technologies.
+- 🌱 Believes consistent improvement beats overnight success.
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+### Have an interesting idea? Let's build something.
+
+I'm open to connecting with developers, discussing ideas, collaborating on projects and exploring opportunities.
+
+<br/>
+
+<a href="mailto:hitens384@gmail.com">
+<img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://linkedin.com/in/hiten-sharma-531796319">
+<img src="https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/HitenSharma7">
+<img src="https://img.shields.io/badge/Follow_My_Journey-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**"Great software isn't just built. It's crafted."**
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=130&section=footer" width="100%" />
 
 </div>
